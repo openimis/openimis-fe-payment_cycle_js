@@ -1,7 +1,6 @@
 import React from 'react';
 import { useSelector } from 'react-redux';
-import { Tab } from '@mui/material';
-import { PublishedComponent, useTranslations } from '@openimis/fe-core';
+import { PublishedComponent, useTranslations, Tab } from '@openimis/fe-core';
 import {
   MODULE_NAME,
   PAYMENT_CYCLE_BENEFITS_TAB_VALUE,
@@ -29,7 +28,7 @@ function PaymentCycleBenefitsTabPanel({ value, paymentCycleUuid }) {
   const rights = useSelector((store) => store?.core?.user?.i_user?.rights ?? []);
   return (
     <PublishedComponent
-      pubRef="policyHolder.TabPanel"
+      pubRef="core.TabPanel"
       module="paymentCycle"
       index={PAYMENT_CYCLE_BENEFITS_TAB_VALUE}
       value={value}
